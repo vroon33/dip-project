@@ -1,0 +1,14 @@
+config,csim_pass,csim_sets,cosim,ii_max,loops,LUT_post,FF_post,DSP_post,BRAM_post,SRL_post,period_postroute_ns,timing_met
+b4,9,9,Pass,1,init:II1/D1;acc:II1/D3,754,1328,29,0,0,7.508,True
+b5,9,9,Pass,1,init:II1/D1;acc:II1/D3,807,1328,29,0,0,8.077,True
+b6,9,9,Pass,1,init:II1/D1;acc:II1/D3,769,1280,33,2,0,8.349,True
+b7,9,9,Pass,1,init:II1/D1;acc:II1/D3,842,1486,35,2,0,8.023,True
+exact,9,9,Pass,1,init:II1/D1;acc:II1/D3,974,1580,35,2,0,8.489,True
+k10,9,9,Pass,1,init:II1/D1;acc:II1/D3,511,1008,16,2,0,9.451,True
+k12,9,9,Pass,1,init:II1/D1;acc:II1/D3,472,948,16,2,0,9.472,True
+k14,9,9,Pass,1,init:II1/D1;acc:II1/D3,474,924,16,2,0,9.528,True
+k16,9,9,Pass,1,init:II1/D1;acc:II1/D3,391,760,14,2,0,9.314,True
+k2,9,9,Pass,1,init:II1/D1;acc:II1/D3,785,1486,33,2,0,9.484,True
+k4,9,9,Pass,1,init:II1/D1;acc:II1/D3,756,1426,29,2,0,9.559,True
+k6,9,9,Pass,1,init:II1/D1;acc:II1/D3,624,1289,18,2,0,9.532,True
+k8,9,9,Pass,1,init:II1/D1;acc:II1/D3,743,1361,16,2,0,9.314,True

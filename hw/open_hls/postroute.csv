@@ -1,0 +1,2 @@
+config,csim_pass,csim_sets,cosim,ii_max,loops,LUT_post,FF_post,DSP_post,BRAM_post,SRL_post,period_postroute_ns,timing_met
+exact,10,10,Pass,1,row_col:II1/D8,222,265,1,4,6,7.032,True
