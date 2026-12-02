@@ -1,0 +1,12 @@
+slot,circuit,file,signature,MAE_PERCENT,MAE,WCE_PERCENT,WCE,WCRE_PERCENT,EP_PERCENT,MRE_PERCENT,MSE,PDK45_PWR,PDK45_AREA,PDK45_DELAY
+m11,mul11u_001,multiplers/11x11_unsigned/pareto_pwr_ep/mul11u_001.c,"uint64_t (uint64_t a, uint64_t b)",0.00,0,0.00,0,0.00,0.00,0.00,0,0.930,1340.8,2.08
+m11,mul11u_003,multiplers/11x11_unsigned/pareto_pwr_wce/mul11u_003.c,"uint64_t (uint64_t a, uint64_t b)",0.019,817,0.094,3953,3740.00,99.75,0.84,10235.081e2,0.728,1081.7,2.38
+m11,mul11u_005,multiplers/11x11_unsigned/pareto_pwr_mre/mul11u_005.c,"uint64_t (uint64_t a, uint64_t b)",0.018,755,0.098,4099,1500.00,99.59,0.64,909745,0.784,1147.0,1.84
+m11,mul11u_02M,multiplers/11x11_unsigned/pareto_pwr_mre/mul11u_02M.c,"uint64_t (uint64_t a, uint64_t b)",0.10,4199,0.50,20821,4166.67,99.82,2.28,28322.623e3,0.640,1027.8,1.80
+m11,mul11u_06R,multiplers/11x11_unsigned/pareto_pwr_mae/mul11u_06R.c,"uint64_t (uint64_t a, uint64_t b)",0.18,7555,0.99,41617,6300.00,99.88,4.96,89807.495e3,0.410,694.1,1.44
+m11,mul11u_07G,multiplers/11x11_unsigned/pareto_pwr_mae/mul11u_07G.c,"uint64_t (uint64_t a, uint64_t b)",0.019,816,0.098,4129,2460.00,99.71,0.80,10360.917e2,0.707,1085.0,2.40
+m11,mul11u_0AG,multiplers/11x11_unsigned/pareto_pwr_ep/mul11u_0AG.c,"uint64_t (uint64_t a, uint64_t b)",0.10,4294,0.20,8369,220.00,98.28,1.84,28977.591e3,0.834,1222.5,2.08
+m11,mul11u_0CV,multiplers/11x11_unsigned/pareto_pwr_mae/mul11u_0CV.c,"uint64_t (uint64_t a, uint64_t b)",0.034,1414,0.20,8386,4352.17,99.84,1.15,31888.497e2,0.657,1066.7,1.60
+m11,mul11u_0CY,multiplers/11x11_unsigned/pareto_pwr_mae/mul11u_0CY.c,"uint64_t (uint64_t a, uint64_t b)",0.09,3787,0.47,19864,6312.50,99.87,3.00,22556.998e3,0.517,845.7,1.98
+m11,mul11u_0DX,multiplers/11x11_unsigned/pareto_pwr_ep/mul11u_0DX.c,"uint64_t (uint64_t a, uint64_t b)",1.18,49343,6.03,252964,3051.52,99.90,19.95,37290.89e5,0.236,524.2,1.13
+m11,mul11u_0F3,multiplers/11x11_unsigned/pareto_pwr_mae/mul11u_0F3.c,"uint64_t (uint64_t a, uint64_t b)",0.38,16085,1.99,83484,6500.00,99.89,9.18,40139.971e4,0.311,561.8,1.54

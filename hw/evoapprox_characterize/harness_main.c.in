@@ -1,0 +1,123 @@
+/* Characterisation main. Included after all circuit models by gen_harness.py.
+ *
+ * Usage: harness <pairs_dir> > results.csv
+ *
+ * Conventions:
+ *   - Every circuit is called as f(a, b) with a = FIRST C parameter, b = SECOND.
+ *     (add8u/add12u: (a, b); add12se: (B, A) in the C source.)
+ *   - u8 : a, b in [0,255];   result = f & 0x1FF (9 bits);  exact = a + b.
+ *   - u12: a, b in [0,4095];  result = f & 0x1FFF (13 bits); exact = a + b.
+ *   - s12 hypothesis "tc":  a, b in [-2048,2047] passed as 12-bit two's complement
+ *                           (x & 0xFFF); result = 13-bit two's complement; exact = a + b.
+ *   - s12 hypothesis "uns": a, b in [0,4095]; result = 13-bit unsigned; exact = a + b.
+ *   - error e = approx - exact (signed).
+ *   - MRE/WCRE: "nz" excludes exact == 0; "max1" uses max(1, |exact|) as the denominator.
+ */
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+
+typedef struct {
+    long long n, nerr, sum_e, sum_abs, sum_sq, emin, emax;
+    double sum_re_nz, sum_re_m1, wcre_nz, wcre_m1;
+    long long n_nz;
+} stats_t;
+
+static void st_init(stats_t *s) {
+    memset(s, 0, sizeof *s);
+    s->emin = (1LL << 62); s->emax = -(1LL << 62);
+}
+
+static inline void st_add(stats_t *s, long long exact, long long approx, long long w) {
+    long long e = approx - exact, ae = e < 0 ? -e : e, aex = exact < 0 ? -exact : exact;
+    s->n += w;
+    if (e) s->nerr += w;
+    s->sum_e += e * w; s->sum_abs += ae * w; s->sum_sq += e * e * w;
+    if (e < s->emin) s->emin = e;
+    if (e > s->emax) s->emax = e;
+    double r1 = (double)ae / (double)(aex > 1 ? aex : 1);
+    s->sum_re_m1 += r1 * w; if (r1 > s->wcre_m1) s->wcre_m1 = r1;
+    if (aex) {
+        double r = (double)ae / (double)aex;
+        s->sum_re_nz += r * w; s->n_nz += w; if (r > s->wcre_nz) s->wcre_nz = r;
+    }
+}
+
+static void st_print(const char *slot, const char *name, const char *mode, const char *hyp,
+                     const stats_t *s) {
+    double n = (double)s->n;
+    double mean = s->sum_e / n, mse = s->sum_sq / n;
+    long long wce = (-s->emin > s->emax) ? -s->emin : s->emax;
+    printf("%s,%s,%s,%s,%lld,%.6f,%.6f,%.6f,%.6f,%.6f,%lld,%lld,%lld,%.6f,%.6f,%.4f,%.4f\n",
+           slot, name, mode, hyp, s->n, 100.0 * s->nerr / n, mean, s->sum_abs / n,
+           sqrt(mse), mse, s->emin, s->emax, wce,
+           s->n_nz ? 100.0 * s->sum_re_nz / s->n_nz : 0.0, 100.0 * s->sum_re_m1 / n,
+           100.0 * s->wcre_nz, 100.0 * s->wcre_m1);
+}
+
+static long long sx13(uint64_t v) { v &= 0x1FFF; return (v & 0x1000) ? (long long)v - 0x2000 : (long long)v; }
+
+/* Count of calls whose raw output had bits set above the documented output width. */
+static long long g_hi_bits = 0;
+
+static long long eval(const circ_t *c, const char *hyp, long long a, long long b) {
+    uint64_t raw;
+    if (!strcmp(c->slot, "u8")) {
+        raw = c->f((uint64_t)a, (uint64_t)b);
+        if (raw & ~(uint64_t)0x1FF) g_hi_bits++;
+        return (long long)(raw & 0x1FF);
+    }
+    if (!strcmp(c->slot, "u12") || strcmp(hyp, "tc")) {
+        raw = c->f((uint64_t)a, (uint64_t)b);
+        if (raw & ~(uint64_t)0x1FFF) g_hi_bits++;
+        return (long long)(raw & 0x1FFF);
+    }
+    raw = c->f((uint64_t)a & 0xFFF, (uint64_t)b & 0xFFF);
+    if (raw & ~(uint64_t)0x1FFF) g_hi_bits++;
+    return sx13(raw);
+}
+
+static int run_pairs(const char *dir, const circ_t *c, const char *hyp) {
+    char path[4096];
+    const char *slot = c->slot;
+    snprintf(path, sizeof path, "%s/pairs_%s.bin", dir, slot);
+    FILE *fp = fopen(path, "rb");
+    if (!fp) { fprintf(stderr, "cannot open %s\n", path); return 1; }
+    stats_t s; st_init(&s);
+    int32_t t[3];
+    while (fread(t, sizeof(int32_t), 3, fp) == 3) {
+        long long a = t[0], b = t[1], w = t[2];
+        st_add(&s, a + b, eval(c, hyp, a, b), w);
+    }
+    fclose(fp);
+    st_print(slot, c->name, "sobel", hyp, &s);
+    return 0;
+}
+
+int main(int argc, char **argv) {
+    if (argc < 2) { fprintf(stderr, "usage: %s <pairs_dir>\n", argv[0]); return 2; }
+    printf("slot,circuit,mode,hyp,n,er_pct,bias,mae,rmse,mse,err_min,err_max,wce,"
+           "mre_nz_pct,mre_max1_pct,wcre_nz_pct,wcre_max1_pct\n");
+    for (int i = 0; i < NCIRC; i++) {
+        const circ_t *c = &CIRCS[i];
+        int is_s12 = !strcmp(c->slot, "s12");
+        const char *hyps[2] = {is_s12 ? "tc" : "-", "uns"};
+        int nh = is_s12 ? 2 : 1;
+        for (int h = 0; h < nh; h++) {
+            stats_t s; st_init(&s);
+            long long lo, hi;
+            if (!strcmp(c->slot, "u8")) { lo = 0; hi = 255; }
+            else if (!strcmp(c->slot, "u12") || !strcmp(hyps[h], "uns")) { lo = 0; hi = 4095; }
+            else { lo = -2048; hi = 2047; }
+            for (long long a = lo; a <= hi; a++)
+                for (long long b = lo; b <= hi; b++)
+                    st_add(&s, a + b, eval(c, hyps[h], a, b), 1);
+            st_print(c->slot, c->name, "all", hyps[h], &s);
+            if (strcmp(hyps[h], "uns") || !is_s12)  /* Sobel pairs: not under the uns hypothesis for s12 */
+                if (run_pairs(argv[1], c, hyps[h])) return 1;
+        }
+        fflush(stdout);
+    }
+    fprintf(stderr, "calls with output bits above the documented width: %lld\n", g_hi_bits);
+    return 0;
+}

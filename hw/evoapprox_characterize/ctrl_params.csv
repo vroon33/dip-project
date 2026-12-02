@@ -1,0 +1,80 @@
+slot,circuit,file,signature,MAE_PERCENT,MAE,WCE_PERCENT,WCE,WCRE_PERCENT,EP_PERCENT,MRE_PERCENT,MSE,PDK45_PWR,PDK45_AREA,PDK45_DELAY
+u16,add16u_00G,adders/16_unsigned/pareto_pwr_mae/add16u_00G.c,"uint64_t (uint64_t a, uint64_t b)",0.29,386,0.92,1206,7900.00,99.92,0.82,222640,0.026,55.4,0.51
+u16,add16u_02E,adders/16_unsigned/pareto_pwr_mae/add16u_02E.c,"uint64_t (uint64_t a, uint64_t b)",3.52,4619,9.74,12763,700.20,99.99,9.54,30582.328e3,0.011,31.9,0.27
+u16,add16u_02U,adders/16_unsigned/pareto_pwr_wce/add16u_02U.c,"uint64_t (uint64_t a, uint64_t b)",0.20,261,0.50,652,100.00,99.90,0.55,92768,0.027,55.8,0.54
+u16,add16u_05T,adders/16_unsigned/pareto_pwr_mre/add16u_05T.c,"uint64_t (uint64_t a, uint64_t b)",0.024,32,0.05,65,6300.00,99.61,0.068,1238,0.041,82.6,0.78
+u16,add16u_073,adders/16_unsigned/pareto_pwr_mae/add16u_073.c,"uint64_t (uint64_t a, uint64_t b)",0.021,27,0.079,103,6300.00,98.74,0.056,1136,0.043,90.6,0.80
+u16,add16u_08F,adders/16_unsigned/pareto_pwr_wce/add16u_08F.c,"uint64_t (uint64_t a, uint64_t b)",0.0048,6.3,0.014,19,1500.00,95.70,0.013,60,0.052,106.1,0.96
+u16,add16u_09P,adders/16_unsigned/pareto_pwr_wce/add16u_09P.c,"uint64_t (uint64_t a, uint64_t b)",0.05,65,0.13,175,100.00,99.71,0.14,5632,0.036,73.7,0.68
+u16,add16u_0B4,adders/16_unsigned/pareto_pwr_wce/add16u_0B4.c,"uint64_t (uint64_t a, uint64_t b)",0.46,601,1.54,2013,3100.00,99.95,1.28,531274,0.022,46.9,0.43
+u16,add16u_0DL,adders/16_unsigned/pareto_pwr_mre/add16u_0DL.c,"uint64_t (uint64_t a, uint64_t b)",0.20,262,0.52,684,6300.00,99.91,0.55,92039,0.026,55.8,0.51
+u16,add16u_0EM,adders/16_unsigned/pareto_pwr_mae/add16u_0EM.c,"uint64_t (uint64_t a, uint64_t b)",0.0018,2.4,0.0053,7.0,400.00,87.50,0.005,8.5,0.057,115.0,1.04
+u16,add16u_0FJ,adders/16_unsigned/pareto_pwr_mre/add16u_0FJ.c,"uint64_t (uint64_t a, uint64_t b)",0.0071,9.3,0.021,27,100.00,96.89,0.02,125,0.050,98.1,0.92
+u16,add16u_0GK,adders/16_unsigned/pareto_pwr_mae/add16u_0GK.c,"uint64_t (uint64_t a, uint64_t b)",0.91,1187,2.90,3803,1503.12,99.98,2.49,20515.545e2,0.018,45.5,0.35
+u16,add16u_0KC,adders/16_unsigned/pareto_pwr_mse/add16u_0KC.c,"uint64_t (uint64_t a, uint64_t b)",4.69,6144,9.49,12444,9500.00,100.00,12.64,43382.861e3,0.0079,20.2,0.19
+u16,add16u_0M0,adders/16_unsigned/pareto_pwr_mae/add16u_0M0.c,"uint64_t (uint64_t a, uint64_t b)",0.057,75,0.19,251,6300.00,99.61,0.16,8209,0.036,71.3,0.68
+u16,add16u_0M6,adders/16_unsigned/pareto_pwr_mse/add16u_0M6.c,"uint64_t (uint64_t a, uint64_t b)",0.54,712,1.80,2365,700.00,99.96,1.50,761357,0.022,46.9,0.43
+u16,add16u_0MH,adders/16_unsigned/pareto_pwr_ep/add16u_0MH.c,"uint64_t (uint64_t a, uint64_t b)",9.90,12976,34.18,44805,6300.00,100.00,22.35,25358.103e4,0.0041,18.3,0.20
+u16,add16u_0NK,adders/16_unsigned/pareto_pwr_mre/add16u_0NK.c,"uint64_t (uint64_t a, uint64_t b)",0.002,2.6,0.0061,8.0,300.00,88.28,0.0054,10,0.057,115.0,1.04
+u16,add16u_0Q7,adders/16_unsigned/pareto_pwr_mse/add16u_0Q7.c,"uint64_t (uint64_t a, uint64_t b)",0.0063,8.3,0.018,23,100.00,96.88,0.018,96,0.051,100.4,0.95
+u16,add16u_0QC,adders/16_unsigned/pareto_pwr_mse/add16u_0QC.c,"uint64_t (uint64_t a, uint64_t b)",0.019,26,0.068,89,6300.00,98.83,0.054,980,0.043,90.6,0.80
+u16,add16u_0QG,adders/16_unsigned/pareto_pwr_mre/add16u_0QG.c,"uint64_t (uint64_t a, uint64_t b)",1.63,2134,4.63,6075,1500.00,99.99,4.52,62975.827e2,0.013,29.1,0.30
+u16,add16u_0RN,adders/16_unsigned/pareto_pwr_wce/add16u_0RN.c,"uint64_t (uint64_t a, uint64_t b)",0.0015,2.0,0.0031,4.0,100.00,93.75,0.0042,5.0,0.060,115.9,1.08
+u16,add16u_1B4,adders/16_unsigned/pareto_pwr_mre/add16u_1B4.c,"uint64_t (uint64_t a, uint64_t b)",0.00061,0.8,0.0015,2.0,100.00,62.50,0.0017,1.0,0.067,132.8,1.20
+u16,add16u_1DM,adders/16_unsigned/pareto_pwr_ep/add16u_1DM.c,"uint64_t (uint64_t a, uint64_t b)",0.00069,0.9,0.0031,4.0,66.67,37.50,0.0019,2.2,0.065,138.4,1.12
+u16,add16u_1E2,adders/16_unsigned/pareto_pwr_ep/add16u_1E2.c,"uint64_t (uint64_t a, uint64_t b)",0.00,0,0.00,0,0.00,0.00,0.00,0,0.072,141.7,1.28
+u16,add16u_1HK,adders/16_unsigned/pareto_pwr_ep/add16u_1HK.c,"uint64_t (uint64_t a, uint64_t b)",0.0014,1.8,0.0076,10,50.00,29.69,0.0037,13,0.066,144.5,1.03
+u16,add16u_1JH,adders/16_unsigned/pareto_pwr_mae/add16u_1JH.c,"uint64_t (uint64_t a, uint64_t b)",0.0066,8.7,0.019,25,1300.00,96.88,0.018,109,0.051,100.4,0.95
+u16,add16u_1MB,adders/16_unsigned/pareto_pwr_ep/add16u_1MB.c,"uint64_t (uint64_t a, uint64_t b)",0.015,20,0.049,64,66.67,49.22,0.041,876,0.062,136.1,0.79
+u16,add16u_1NN,adders/16_unsigned/pareto_pwr_ep/add16u_1NN.c,"uint64_t (uint64_t a, uint64_t b)",0.00061,0.8,0.0031,4.0,50.00,18.75,0.0016,3.0,0.069,144.5,1.11
+u16,add16u_1US,adders/16_unsigned/pareto_pwr_ep/add16u_1US.c,"uint64_t (uint64_t a, uint64_t b)",0.056,74,0.32,418,200.00,68.55,0.15,14574,0.057,143.1,0.63
+u16,add16u_1X9,adders/16_unsigned/pareto_pwr_ep/add16u_1X9.c,"uint64_t (uint64_t a, uint64_t b)",2.01,2631,6.46,8465,1600.00,89.45,5.41,16774.987e3,0.052,122.0,0.32
+m8u,mul8u_125K,multiplers/8x8_unsigned/pareto_pwr_mre/mul8u_125K.c,"uint64_t (const uint64_t B,const uint64_t A)",0.00095,0.62,0.0092,6.0,28.57,17.19,0.023,2.5,0.384,674.9,1.42
+m8u,mul8u_12N4,multiplers/8x8_unsigned/pareto_pwr_mre/mul8u_12N4.c,"uint64_t (const uint64_t B,const uint64_t A)",0.43,284,2.15,1408,80.00,87.31,4.20,139814,0.142,390.5,1.09
+m8u,mul8u_13QR,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_13QR.c,"uint64_t (const uint64_t B,const uint64_t A)",4.83,3168,19.46,12754,100.00,99.20,44.00,15608.397e3,0.0085,41.3,0.20
+m8u,mul8u_1446,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_1446.c,"uint64_t (const uint64_t B,const uint64_t A)",0.018,12,0.29,192,28.57,9.38,0.13,1792,0.388,683.3,1.35
+m8u,mul8u_14VP,multiplers/8x8_unsigned/pareto_pwr_mre/mul8u_14VP.c,"uint64_t (const uint64_t B,const uint64_t A)",0.0076,5.0,0.064,42,40.00,39.26,0.14,87,0.364,654.2,1.38
+m8u,mul8u_150Q,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_150Q.c,"uint64_t (const uint64_t B,const uint64_t A)",0.0076,5.0,0.064,42,40.00,37.30,0.15,93,0.360,660.3,1.39
+m8u,mul8u_17C8,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_17C8.c,"uint64_t (const uint64_t B,const uint64_t A)",7.41,4858,25.78,16896,300.00,99.21,57.81,37660.75e3,0.0019,15.5,0.10
+m8u,mul8u_17KS,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_17KS.c,"uint64_t (const uint64_t B,const uint64_t A)",0.56,370,2.41,1577,103.12,98.99,10.85,209723,0.104,239.3,1.00
+m8u,mul8u_17QU,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_17QU.c,"uint64_t (const uint64_t B,const uint64_t A)",8.01,5249,27.24,17853,300.00,99.22,59.69,42811.074e3,0.0017,13.1,0.10
+m8u,mul8u_185Q,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_185Q.c,"uint64_t (const uint64_t B,const uint64_t A)",0.18,119,0.79,518,125.00,98.05,4.16,22286,0.206,427.5,1.41
+m8u,mul8u_18DU,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_18DU.c,"uint64_t (const uint64_t B,const uint64_t A)",2.28,1491,9.08,5953,100.00,99.16,28.42,33959.043e2,0.031,96.7,0.53
+m8u,mul8u_19DB,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_19DB.c,"uint64_t (const uint64_t B,const uint64_t A)",0.18,119,0.66,431,101.56,98.37,4.42,21037,0.206,395.6,1.34
+m8u,mul8u_1AGV,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_1AGV.c,"uint64_t (const uint64_t B,const uint64_t A)",0.67,442,2.94,1925,300.00,99.05,12.14,305440,0.095,228.5,1.08
+m8u,mul8u_1CMB,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_1CMB.c,"uint64_t (const uint64_t B,const uint64_t A)",0.65,426,6.23,4084,65.98,65.97,4.05,645336,0.237,479.2,1.59
+m8u,mul8u_1JFF,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_1JFF.c,"uint16_t (uint8_t a, uint8_t b)",0.00,0,0.00,0,0.00,0.00,0.00,0,0.391,709.6,1.43
+m8u,mul8u_2AC,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_2AC.c,"uint64_t (const uint64_t B,const uint64_t A)",0.037,25,0.12,79,3100.00,98.12,1.25,892,0.311,508.3,1.39
+m8u,mul8u_2HH,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_2HH.c,"uint64_t (const uint64_t B,const uint64_t A)",0.057,37,0.18,115,8300.00,97.72,2.56,2008,0.302,542.5,1.44
+m8u,mul8u_2P7,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_2P7.c,"uint64_t (const uint64_t B,const uint64_t A)",0.0015,1.0,0.0046,3.0,100.00,64.06,0.052,1.9,0.386,676.3,1.42
+m8u,mul8u_7C1,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_7C1.c,"uint64_t (const uint64_t B,const uint64_t A)",0.13,87,2.38,1558,64.00,39.93,1.04,52863,0.329,606.8,1.36
+m8u,mul8u_CK5,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_CK5.c,"uint64_t (const uint64_t B,const uint64_t A)",0.017,11,0.061,40,300.00,87.54,0.59,212,0.345,604.5,1.41
+m8u,mul8u_DM1,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_DM1.c,"uint64_t (const uint64_t B,const uint64_t A)",0.20,134,0.89,585,700.00,98.16,4.73,27987,0.195,401.7,1.52
+m8u,mul8u_E9R,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_E9R.c,"uint64_t (const uint64_t B,const uint64_t A)",24.81,16256,99.22,65025,100.00,99.22,100.00,47164.981e4,0.000,0.0,0.00
+m8u,mul8u_FTA,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_FTA.c,"uint64_t (const uint64_t B,const uint64_t A)",0.89,581,4.29,2809,125.00,98.74,13.96,543210,0.084,214.5,0.95
+m8u,mul8u_GS2,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_GS2.c,"uint64_t (const uint64_t B,const uint64_t A)",0.057,37,1.14,748,64.00,29.93,0.51,12684,0.356,632.6,1.38
+m8u,mul8u_JQQ,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_JQQ.c,"uint64_t (const uint64_t B,const uint64_t A)",1.12,731,15.53,10176,44.44,19.82,2.64,55767.68e2,0.371,661.2,1.36
+m8u,mul8u_JV3,multiplers/8x8_unsigned/pareto_pwr_wce/mul8u_JV3.c,"uint64_t (const uint64_t B,const uint64_t A)",2.15,1409,8.21,5380,7100.00,99.16,39.78,30865.11e2,0.034,110.8,0.58
+m8u,mul8u_KEM,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_KEM.c,"uint64_t (const uint64_t B,const uint64_t A)",0.0046,3.0,0.017,11,100.00,75.00,0.18,17,0.370,637.8,1.40
+m8u,mul8u_L40,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_L40.c,"uint64_t (const uint64_t B,const uint64_t A)",1.54,1011,13.92,9124,152.38,74.91,7.46,36892.825e2,0.189,437.4,1.48
+m8u,mul8u_LM7,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_LM7.c,"uint64_t (const uint64_t B,const uint64_t A)",0.0014,0.91,0.015,10,28.57,19.53,0.033,5.0,0.380,663.6,1.40
+m8u,mul8u_NGR,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_NGR.c,"uint64_t (const uint64_t B,const uint64_t A)",0.065,42,0.25,161,150.00,96.37,1.90,2764,0.276,511.5,1.37
+m8u,mul8u_QJD,multiplers/8x8_unsigned/pareto_pwr_mse/mul8u_QJD.c,"uint64_t (const uint64_t B,const uint64_t A)",0.017,11,0.082,54,200.00,74.80,0.51,241,0.344,624.2,1.40
+m8u,mul8u_QKX,multiplers/8x8_unsigned/pareto_pwr_mre/mul8u_QKX.c,"uint64_t (const uint64_t B,const uint64_t A)",5.09,3334,49.23,32261,100.00,97.47,21.95,34405.106e3,0.029,112.2,0.18
+m8u,mul8u_RCG,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_RCG.c,"uint64_t (const uint64_t B,const uint64_t A)",0.43,284,4.48,2938,52.95,49.91,2.61,386332,0.309,561.8,1.73
+m8u,mul8u_Y48,multiplers/8x8_unsigned/pareto_pwr_mae/mul8u_Y48.c,"uint64_t (const uint64_t B,const uint64_t A)",0.00019,0.12,0.0031,2.0,22.22,6.25,0.0053,0.25,0.390,682.8,1.41
+m8u,mul8u_YX7,multiplers/8x8_unsigned/pareto_pwr_ep/mul8u_YX7.c,"uint64_t (const uint64_t B,const uint64_t A)",4.84,3169,49.22,32258,66.67,88.71,15.66,33602.746e3,0.061,220.6,0.26
+m8u,mul8u_ZFB,multiplers/8x8_unsigned/pareto_pwr_mre/mul8u_ZFB.c,"uint64_t (const uint64_t B,const uint64_t A)",0.059,38,0.45,292,43.56,69.26,0.80,3147,0.304,590.4,1.13
+m8s,mul8s_1KR3,multiplers/8x8_signed/pareto_pwr_ep/mul8s_1KR3.c,"int16_t (int8_t A, int8_t B)",3.08,2016,12.30,8064,6300.00,98.05,135.77,72829.102e2,0.052,172.2,0.89
+m8s,mul8s_1KR6,multiplers/8x8_signed/pareto_pwr_mae/mul8s_1KR6.c,"int16_t (int8_t A, int8_t B)",0.051,33,0.21,137,900.00,74.80,2.73,2746,0.363,635.0,1.37
+m8s,mul8s_1KR8,multiplers/8x8_signed/pareto_pwr_ep/mul8s_1KR8.c,"int16_t (int8_t A, int8_t B)",0.049,32,0.20,128,100.00,49.80,2.40,2731,0.369,652.8,1.37
+m8s,mul8s_1KRC,multiplers/8x8_signed/pareto_pwr_mre/mul8s_1KRC.c,"int16_t (int8_t A, int8_t B)",0.056,36,0.25,161,3300.00,84.18,3.64,2872,0.351,599.8,1.36
+m8s,mul8s_1KTY,multiplers/8x8_signed/pareto_pwr_ep/mul8s_1KTY.c,"int16_t (int8_t A, int8_t B)",0.34,224,1.37,896,700.00,87.16,15.72,95576,0.237,482.4,1.19
+m8s,mul8s_1KV8,multiplers/8x8_signed/pareto_pwr_ep/mul8s_1KV8.c,"int16_t (int8_t A, int8_t B)",0.00,0,0.00,0,0.00,0.00,0.00,0,0.425,729.8,1.48
+m8s,mul8s_1KVA,multiplers/8x8_signed/pareto_pwr_mae/mul8s_1KVA.c,"int16_t (int8_t A, int8_t B)",0.0018,1.2,0.0076,5.0,500.00,50.00,0.28,3.8,0.422,711.0,1.48
+m8s,mul8s_1KVB,multiplers/8x8_signed/pareto_pwr_mae/mul8s_1KVB.c,"int16_t (int8_t A, int8_t B)",0.0064,4.2,0.026,17,1700.00,68.75,0.90,34,0.410,685.2,1.47
+m8s,mul8s_1KVL,multiplers/8x8_signed/pareto_pwr_mre/mul8s_1KVL.c,"int16_t (int8_t A, int8_t B)",0.15,101,0.69,449,6500.00,91.89,8.93,19690,0.289,543.0,1.33
+m8s,mul8s_1KX2,multiplers/8x8_signed/pareto_pwr_mse/mul8s_1KX2.c,"int16_t (int8_t A, int8_t B)",0.019,12,0.075,49,4900.00,81.25,2.53,248,0.391,641.1,1.51
+m8s,mul8s_1L1G,multiplers/8x8_signed/pareto_pwr_mae/mul8s_1L1G.c,"uint16_t (uint8_t A, uint8_t B)",0.52,340,2.66,1743,6300.00,97.75,27.44,191238,0.126,284.9,0.94
+m8s,mul8s_1L2D,multiplers/8x8_signed/pareto_pwr_mae/mul8s_1L2D.c,"uint16_t (uint8_t A, uint8_t B)",0.23,150,1.16,759,1500.00,93.16,12.26,38236,0.200,411.6,1.14
+m8s,mul8s_1L2H,multiplers/8x8_signed/pareto_pwr_ep/mul8s_1L2H.c,"uint16_t (uint8_t A, uint8_t B)",0.081,53,0.39,255,300.00,74.61,4.41,5462,0.301,558.9,1.36
