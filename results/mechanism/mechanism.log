@@ -1,0 +1,218 @@
+  raw: image 1/50
+  raw: image 2/50
+  raw: image 3/50
+  raw: image 4/50
+  raw: image 5/50
+  raw: image 6/50
+  raw: image 7/50
+  raw: image 8/50
+  raw: image 9/50
+  raw: image 10/50
+  raw: image 11/50
+  raw: image 12/50
+  raw: image 13/50
+  raw: image 14/50
+  raw: image 15/50
+  raw: image 16/50
+  raw: image 17/50
+  raw: image 18/50
+  raw: image 19/50
+  raw: image 20/50
+  raw: image 21/50
+  raw: image 22/50
+  raw: image 23/50
+  raw: image 24/50
+  raw: image 25/50
+  raw: image 26/50
+  raw: image 27/50
+  raw: image 28/50
+  raw: image 29/50
+  raw: image 30/50
+  raw: image 31/50
+  raw: image 32/50
+  raw: image 33/50
+  raw: image 34/50
+  raw: image 35/50
+  raw: image 36/50
+  raw: image 37/50
+  raw: image 38/50
+  raw: image 39/50
+  raw: image 40/50
+  raw: image 41/50
+  raw: image 42/50
+  raw: image 43/50
+  raw: image 44/50
+  raw: image 45/50
+  raw: image 46/50
+  raw: image 47/50
+  raw: image 48/50
+  raw: image 49/50
+  raw: image 50/50
+  check raw: max |mse_mean (sweep) - recomputed| = 0
+  check raw: max |bias_mean (sweep) - recomputed| = 0
+  check raw: max |flipT0_mean (sweep) - recomputed| = 0
+
+=== Sobel, raw input: 100 designs (exact excluded); T0 = 300 ===
+  H1 drop-in F(T0) - exact vs  signed bias: -0.192 (p = 0.06);  PSNR: +0.663 (p = 6e-14);  -flips: +0.674 (p = 1e-14)
+     post hoc: drop-in F(T0) change vs -|bias|: +0.594 (p = 7e-11);  -std: +0.652 (p = 2e-13)
+  H2 re-tuned ODS - exact vs   -std: +0.326 (p = 0.0009);  signed bias: -0.064 (p = 0.5);  |bias|: +0.302 (p = 0.002);  PSNR: +0.331 (p = 0.0008)
+     other error statistics vs ODS change:  -rate: +0.183 (p = 0.07);  -p99: +0.328 (p = 0.0009);  -flips: +0.347 (p = 0.0004)
+  H3 FOM vs exact at T0 vs  PSNR: +0.946 (p = 1e-49);  -flips: +0.946 (p = 8e-50);  -std: +0.925 (p = 6e-43)
+  share of MSE from bias^2 (median over designs): 0.011; designs with bias^2 > half the MSE: 6
+
+  disagreement by mechanism (raw, drop-in; residual of FT0_minus_exact after an isotonic fit on psnr255_pooled):
+               n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                                 
+  multi-slot   2     4.125     12.49    -0.2484    -0.09866         0.1018         NaN
+  u12         29    -9.543      45.1   -0.05299    0.006585        0.03034      0.7379
+  u8          30     4.402     49.37    -0.0123   7.332e-05       0.003577      0.8051
+  M-trn        5     18.21     45.21 -0.0008976  -0.0006928      0.0007166           1
+  G-trn        6     13.21     48.19 -0.0007742   5.813e-05       0.000446      0.9429
+  s12         17      12.6     50.56  4.893e-05   0.0003998      0.0004166     -0.2525
+  M-rnd        5      23.1     45.21  -9.36e-05   2.159e-05      9.178e-05         0.8
+  G-rnd        6     20.63     48.19 -4.849e-05   6.354e-05      6.876e-05      0.8286
+
+  disagreement by mechanism (raw, re-tuned; residual of ods_minus_exact after an isotonic fit on psnr255_pooled):
+               n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                                 
+  multi-slot   2     4.125     12.49    -0.1034    -0.06255        0.06306         NaN
+  u12         29    -9.543      45.1   -0.01336    0.004774       0.006704      0.4389
+  u8          30     4.402     49.37  -0.003885  -0.0003838       0.001998      0.5911
+  G-trn        6     13.21     48.19 -0.0007967  -0.0007094      0.0007094           1
+  M-trn        5     18.21     45.21 -0.0004746  -0.0003935      0.0004708         0.8
+  s12         17      12.6     50.56  0.0002122   0.0002772      0.0002941     -0.7255
+  M-rnd        5      23.1     45.21 -0.0001121   -4.72e-05      0.0001138         0.5
+  G-rnd        6     20.63     48.19 -8.754e-05  -1.472e-05      8.148e-05      0.5429
+
+  per class: error statistics (ranges over designs)
+              bias_lo  bias_hi  std_lo  std_hi  rate_lo  rate_hi  p99_hi
+  cls                                                                   
+  G-rnd         -7.98 -0.00332   0.992    22.2    0.247     0.96      56
+  G-trn       0.00332     21.2   0.992    50.9    0.247    0.969     122
+  M-rnd         -1.78        1   0.999    17.7     0.49    0.959      32
+  M-trn         -25.6    -0.98   0.999    17.6     0.49    0.959      62
+  multi-slot    -94.8     29.1    52.2     121    0.976    0.983     614
+  s12           -1.08     28.1   0.748    51.9   0.0867     0.98     130
+  u12           -96.8      528       1     551    0.384        1    1619
+  u8          0.00991     49.4   0.867     143    0.372    0.952     530
+  smooth: image 1/50
+  smooth: image 2/50
+  smooth: image 3/50
+  smooth: image 4/50
+  smooth: image 5/50
+  smooth: image 6/50
+  smooth: image 7/50
+  smooth: image 8/50
+  smooth: image 9/50
+  smooth: image 10/50
+  smooth: image 11/50
+  smooth: image 12/50
+  smooth: image 13/50
+  smooth: image 14/50
+  smooth: image 15/50
+  smooth: image 16/50
+  smooth: image 17/50
+  smooth: image 18/50
+  smooth: image 19/50
+  smooth: image 20/50
+  smooth: image 21/50
+  smooth: image 22/50
+  smooth: image 23/50
+  smooth: image 24/50
+  smooth: image 25/50
+  smooth: image 26/50
+  smooth: image 27/50
+  smooth: image 28/50
+  smooth: image 29/50
+  smooth: image 30/50
+  smooth: image 31/50
+  smooth: image 32/50
+  smooth: image 33/50
+  smooth: image 34/50
+  smooth: image 35/50
+  smooth: image 36/50
+  smooth: image 37/50
+  smooth: image 38/50
+  smooth: image 39/50
+  smooth: image 40/50
+  smooth: image 41/50
+  smooth: image 42/50
+  smooth: image 43/50
+  smooth: image 44/50
+  smooth: image 45/50
+  smooth: image 46/50
+  smooth: image 47/50
+  smooth: image 48/50
+  smooth: image 49/50
+  smooth: image 50/50
+  check smooth: max |mse_mean (sweep) - recomputed| = 0
+  check smooth: max |bias_mean (sweep) - recomputed| = 0
+  check smooth: max |flipT0_mean (sweep) - recomputed| = 0
+
+=== Sobel, smooth input: 100 designs (exact excluded); T0 = 200 ===
+  H1 drop-in F(T0) - exact vs  signed bias: +0.023 (p = 0.8);  PSNR: +0.461 (p = 1e-06);  -flips: +0.471 (p = 8e-07)
+     post hoc: drop-in F(T0) change vs -|bias|: +0.484 (p = 3e-07);  -std: +0.445 (p = 4e-06)
+  H2 re-tuned ODS - exact vs   -std: +0.315 (p = 0.001);  signed bias: +0.068 (p = 0.5);  |bias|: +0.394 (p = 5e-05);  PSNR: +0.321 (p = 0.001)
+     other error statistics vs ODS change:  -rate: +0.226 (p = 0.02);  -p99: +0.304 (p = 0.002);  -flips: +0.334 (p = 0.0007)
+  H3 FOM vs exact at T0 vs  PSNR: +0.930 (p = 2e-44);  -flips: +0.957 (p = 2e-54);  -std: +0.917 (p = 9e-41)
+  share of MSE from bias^2 (median over designs): 0.012; designs with bias^2 > half the MSE: 6
+
+  disagreement by mechanism (smooth, drop-in; residual of FT0_minus_exact after an isotonic fit on psnr255_pooled):
+               n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                                 
+  multi-slot   2     7.005     12.25    -0.2672     -0.1312         0.1611         NaN
+  u12         29    -9.443     45.07   -0.04854    0.007665        0.03043       0.701
+  u8          30     5.956     49.32   -0.01513    0.001478       0.008323      0.3139
+  M-trn        5     18.51     45.27  -0.007431    -0.00671       0.006741         0.9
+  G-trn        6     13.14     48.22  -0.001659    0.002794       0.003233      0.9429
+  M-rnd        5      23.2     45.27  -0.001777   -0.001702       0.002127         0.9
+  s12         17     12.36     50.34 -2.144e-05    0.001639       0.001724      -0.473
+  G-rnd        6     20.85     48.22   -0.00156    -0.00112       0.001324      0.8286
+
+  disagreement by mechanism (smooth, re-tuned; residual of ods_minus_exact after an isotonic fit on psnr255_pooled):
+               n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                                 
+  multi-slot   2     7.005     12.25   -0.04835    -0.01359        0.02824         NaN
+  u12         29    -9.443     45.07   -0.01204     0.00274       0.004286      0.5281
+  u8          30     5.956     49.32  -0.007373   -0.001287         0.0037      0.3535
+  M-rnd        5      23.2     45.27  -0.002159   -0.002346       0.002346         0.9
+  G-rnd        6     20.85     48.22  -0.001742   -0.001929       0.001929      0.7143
+  G-trn        6     13.14     48.22  -0.001984  -0.0007426       0.001331      0.9429
+  s12         17     12.36     50.34  0.0005752   0.0008923        0.00104     -0.4314
+  M-trn        5     18.51     45.27 -2.719e-05  -0.0002145      0.0002145        -0.2
+
+  per class: error statistics (ranges over designs)
+               bias_lo  bias_hi  std_lo  std_hi  rate_lo  rate_hi  p99_hi
+  cls                                                                    
+  G-rnd          -8.89 -0.00283   0.989    21.2    0.245    0.952      56
+  G-trn        0.00283       24   0.989    50.1    0.245     0.96     124
+  M-rnd           -2.2     1.02   0.998    17.4    0.483    0.952      32
+  M-trn          -24.4   -0.965   0.998    17.3    0.483    0.952      62
+  multi-slot     -69.1     32.9    52.1    86.4    0.976    0.976     432
+  s12        -0.000916     31.9   0.763    51.8   0.0873    0.979     131
+  u12            -70.8      529    1.01     537     0.24        1    1617
+  u8            0.0145     32.2   0.872     123    0.375    0.951     486
+
+=== Harris: 22 designs ===
+  repeatability change vs PSNR of R: +0.815 (p = 4e-06);  vs product bias (multiplier designs, 10): -0.588 (p = 0.07)
+
+  disagreement by mechanism (Harris; residual of rep_minus_exact after an isotonic fit on psnr_R_pooled):
+          n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                            
+  k-csd   2     50.89     69.98   0.001723     0.01099        0.01099         NaN
+  u8      2     50.95     57.13   -0.01804   -0.005447       0.005447         NaN
+  u12     2     43.48        52   -0.05575   -0.005439       0.005439         NaN
+  shift   6     49.01     84.24  -0.006733    0.001334       0.001447      0.8286
+  m11    10     34.04     67.85   -0.04021   -0.000821        0.00139       0.903
+
+=== Gaussian control: 78 designs with finite PSNR ===
+  denoising change vs PSNR: +0.913 (p = 2e-31);  vs signed bias: +0.694 (p = 2e-12)
+
+  disagreement by mechanism (Gaussian smoother; residual of dpsnr_dn after an isotonic fit on psnr_field):
+        n  psnr_min  psnr_max  task_mean  resid_mean  resid_absmean  rho_within
+  cls                                                                          
+  m8u  33     6.379     66.03     -4.105  -0.0004481        0.01828       0.982
+  u16  29     10.01     78.04     -1.879    0.000814       0.002848      0.8291
+  trn   7     51.21     72.24  -0.003716  -0.0009738      0.0009738           1
+  rnd   7     57.09     72.18 -0.0002166  -0.0002859      0.0002859      0.8571
+  csd   2     19.04     30.55     -5.579           0              0         NaN

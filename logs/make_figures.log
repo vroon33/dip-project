@@ -1,0 +1,21 @@
+fig1 LUT_post: 9 designs below ODS F 0.470 not shown; PSNR pick exact+u8=add8u_5ME, task pick exact+u8=add8u_8AS
+fig1 dyn_mW: 9 designs below ODS F 0.470 not shown; PSNR pick exact+u8=add8u_5ME, task pick exact+u12g=add12u_013+u12m=add12u_013
+wrote fig1_sobel_pareto.pdf/.png
+fig2 Sobel + threshold: tau +0.246 p 0.00029 n 100 (excluded non-finite: 0)
+fig2 Harris: tau +0.758 p 3e-08 n 22 (excluded non-finite: 0)
+fig2 Gaussian, control: tau +0.804 p 2.2e-25 n 78 (excluded non-finite: 6)
+fig2 8×8 DCT, control: tau +0.942 p 7.1e-21 n 28 (excluded non-finite: 1)
+fig2 Gaussian → Otsu → opening: tau +0.865 p 1e-27 n 78 (excluded non-finite: 18)
+wrote fig2_ranking.pdf/.png
+fig3: 78 circuits with finite PSNR; 26 below -0.5 dB clipped in (a)
+wrote fig3_two_uses.pdf/.png
+fig4: Spearman +0.601 p 3.9e-06
+wrote fig4_rq4.pdf/.png
+fig5 default gaussian_as_a_smoother.csv: 85 designs, 21 off scale; PSNR pick m8u=mul8u_1AGV (276 LUT, dpsnr_dn -1.44); task pick rnd8 (290 LUT, dpsnr_dn -0.001251); DSP range 1-4
+fig5 default gaussian_as_a_segmentation_front_end.csv: 85 designs, 17 off scale; PSNR pick m8u=mul8u_1AGV (276 LUT, comp_err 0.09474); task pick rnd5 (296 LUT, comp_err 0.001438); DSP range 1-4
+fig5 default dct.csv: 30 designs, 13 off scale; PSNR pick rnd5 (1662 LUT, bd_rate inf); task pick rnd2 (1843 LUT, bd_rate -0.2417); DSP range 0-62
+wrote fig5_controls_pareto_default.pdf/.png
+fig5 fabric gaussian_as_a_smoother.csv: 85 designs, 21 off scale; PSNR pick m8u=mul8u_1AGV (495 LUT, dpsnr_dn -1.44); task pick trn8 (509 LUT, dpsnr_dn -0.01773); DSP range 0-0
+fig5 fabric gaussian_as_a_segmentation_front_end.csv: 85 designs, 17 off scale; PSNR pick m8u=mul8u_1AGV (495 LUT, comp_err 0.09474); task pick trn3 (519 LUT, comp_err 0.004278); DSP range 0-0
+fig5 fabric dct.csv: 30 designs, 13 off scale; PSNR pick csd2 (2859 LUT, bd_rate inf); task pick rnd2 (4641 LUT, bd_rate -0.2417); DSP range 0-0
+wrote fig5_controls_pareto_fabric.pdf/.png

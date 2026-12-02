@@ -1,0 +1,125 @@
+105 configs with post-route costs; without costs: []
+                                                              config  LUT_post  FF_post  dyn_mW      psnr  fomT0_mean  ods_F  ods_T  ods_minus_exact  ci95_lo  ci95_hi  front_ods_F_LUT_post  front_ods_F_dyn_mW
+M-trn-2+u8=add8u_88L+u12g=add12u_2MB+u12m=add12u_1KC+s12=add12se_529       140      236   6.486    4.1253      0.0000 0.2886     25          -0.2071  -0.2544  -0.1656                  True                True
+                               exact+u12g=add12u_04U+u12m=add12u_04U       179      272   7.647    6.2329      0.0794 0.4214    229          -0.0743  -0.1144  -0.0424                  True               False
+                               exact+u12g=add12u_2MB+u12m=add12u_2MB       191      265   7.639    4.0510      0.0000 0.4523      6          -0.0434  -0.0861  -0.0111                  True                True
+                               exact+u12g=add12u_4X2+u12m=add12u_4X2       195      290   8.124    6.2026      0.6527 0.4503    450          -0.0455  -0.0800  -0.0147                 False               False
+                               exact+u12g=add12u_4M3+u12m=add12u_4M3       197      279   8.334   -9.5430      0.3327 0.4613   1573          -0.0344  -0.0802   0.0062                  True                True
+                               exact+u12g=add12u_0HR+u12m=add12u_0HR       198      300   8.657    8.3051      0.7073 0.4940    370          -0.0018  -0.0179   0.0128                  True               False
+                                                  exact+u8=add8u_8GM       199      278   8.947   11.8886      0.7979 0.4766    373          -0.0191  -0.0336  -0.0071                 False               False
+                               exact+u12g=add12u_1KC+u12m=add12u_1KC       199      280   8.147    6.2460      0.3696 0.4256    170          -0.0701  -0.1140  -0.0341                 False               False
+                                                  exact+u8=add8u_8ES       201      278   8.922   10.8901      0.7653 0.4764    391          -0.0193  -0.0347  -0.0065                 False               False
+                               exact+u12g=add12u_2PX+u12m=add12u_2PX       202      278   8.277    0.8151      0.6465 0.4304    597          -0.0653  -0.1156  -0.0274                 False               False
+                                                  exact+u8=add8u_04A       204      281   9.144    6.5085      0.6519 0.4733    540          -0.0224  -0.0405  -0.0068                 False               False
+                                                  exact+u8=add8u_88L       205      280   9.252    4.4024      0.5829 0.4508    511          -0.0449  -0.0739  -0.0203                 False               False
+                                                  exact+u8=add8u_8AS       208      282   9.267   12.0911      0.8391 0.5003    344           0.0046  -0.0029   0.0115                  True                True
+                               exact+u12g=add12u_2L7+u12m=add12u_2L7       208      288   8.722    1.6455      0.6338 0.4385    621          -0.0572  -0.1010  -0.0239                 False               False
+                               exact+u12g=add12u_0FY+u12m=add12u_0FY       209      305   8.661   10.5511      0.8616 0.4924    353          -0.0033  -0.0087   0.0013                 False               False
+                                                  exact+u8=add8u_8LL       209      324   9.627   22.3854      0.9843 0.4954    301          -0.0003  -0.0009   0.0007                 False               False
+                               exact+u12g=add12u_013+u12m=add12u_013       210      301   8.574   12.6173      0.9174 0.4989    323           0.0032  -0.0005   0.0068                 False                True
+                                                  exact+u8=add8u_0H4       213      325   9.803   17.4623      0.9658 0.4946    297          -0.0011  -0.0025   0.0009                 False               False
+                                                  exact+u8=add8u_006       213      321   9.515   13.4331      0.8812 0.4818    336          -0.0139  -0.0227  -0.0049                 False               False
+                               exact+u12g=add12u_1SA+u12m=add12u_1SA       214      316   9.100   11.8929      0.8751 0.4971    334           0.0014  -0.0051   0.0067                 False               False
+                                                  exact+u8=add8u_5ME       216      324   9.783   35.8886      0.9976 0.4957    291          -0.0001  -0.0004   0.0004                 False               False
+                                                             G-trn-6       217      339  10.032   13.2109      0.9339 0.4931    257          -0.0027  -0.0054   0.0007                 False               False
+                               exact+u12g=add12u_0XE+u12m=add12u_0XE       218      310   9.026   21.0706      0.9851 0.4956    283          -0.0002  -0.0010   0.0010                 False               False
+                                                  exact+u8=add8u_5NH       219      320   9.693   28.7435      0.9938 0.4955    291          -0.0002  -0.0007   0.0005                 False               False
+                                                  exact+u8=add8u_5G5       219      327   9.807   29.1812      0.9936 0.4956    290          -0.0001  -0.0007   0.0004                 False               False
+                                                             G-trn-5       220      340  10.193   19.7331      0.9736 0.4948    289          -0.0010  -0.0028   0.0001                 False               False
+                                                  exact+u8=add8u_1DK       220      330  10.232   27.6901      0.9932 0.4955    301          -0.0002  -0.0006   0.0005                 False               False
+                                                  exact+u8=add8u_8FD       221      331  10.151   24.1603      0.9890 0.4951    291          -0.0007  -0.0013   0.0002                 False               False
+                                                             M-trn-5       221      337  10.221   23.8391      0.8703 0.4955    257          -0.0003  -0.0011   0.0001                 False               False
+                                                             M-trn-6       221      336  10.144   18.2146      0.8703 0.4938    257          -0.0020  -0.0039   0.0000                 False               False
+                                                  exact+u8=add8u_8BB       222      327   9.926   19.6162      0.9680 0.4938    307          -0.0019  -0.0039   0.0002                 False               False
+                                                  exact+u8=add8u_5SY       222      328   9.886   26.4885      0.9916 0.4955    291          -0.0003  -0.0008   0.0005                 False               False
+                                                             M-trn-4       222      338  10.329   29.9010      0.9721 0.4955    289          -0.0003  -0.0005   0.0001                 False               False
+                                                             M-trn-3       223      339  10.191   36.7319      0.9721 0.4958    289           0.0001  -0.0003   0.0003                 False               False
+                                                  exact+u8=add8u_5EZ       223      327  10.044   34.7597      0.9949 0.4956    290          -0.0002  -0.0004   0.0004                 False               False
+                                                             M-trn-2       223      340  10.536   45.2093      1.0000 0.4958    289           0.0000  -0.0002   0.0003                 False               False
+                                                  exact+u8=add8u_5M7       223      329  10.290   38.1578      0.9952 0.4957    300          -0.0000  -0.0003   0.0004                 False               False
+                                                             M-trn-1       223      341  10.336 1000.0000      1.0000 0.4957    300           0.0000   0.0000   0.0000                 False               False
+                                                               exact       224      331  10.316 1000.0000      1.0000 0.4957    300           0.0000   0.0000   0.0000                 False               False
+                                                             G-trn-4       224      341  10.276   26.2103      0.9901 0.4953    289          -0.0004  -0.0013   0.0003                 False               False
+                                                  exact+u8=add8u_5HQ       224      345  10.287   30.0387      0.9948 0.4954    301          -0.0003  -0.0006   0.0004                 False               False
+                                                  exact+u8=add8u_0CA       224      284   9.628   12.9207      0.8509 0.5011    335           0.0054  -0.0017   0.0120                  True                True
+                                                  exact+u8=add8u_01R       225      328  10.072   39.7667      0.9955 0.4956    290          -0.0001  -0.0004   0.0003                 False               False
+                                                  exact+u8=add8u_8KJ       226      329   9.976   23.8549      0.9893 0.4957    291          -0.0001  -0.0008   0.0007                 False               False
+                                                  exact+u8=add8u_5LT       226      367  11.206   36.0272      0.9976 0.4957    291          -0.0000  -0.0004   0.0004                 False               False
+                                                  exact+u8=add8u_8MK       226      331  10.245   34.5044      0.9970 0.4958    291           0.0001  -0.0004   0.0004                 False               False
+                                                  exact+u8=add8u_8KZ       226      328   9.850   23.3346      0.9880 0.4955    291          -0.0002  -0.0009   0.0008                 False               False
+                                                  exact+u8=add8u_5QL       227      331  10.232   42.3526      0.9976 0.4956    300          -0.0001  -0.0002   0.0002                 False               False
+                                                             M-rnd-6       227      325  10.209   23.1033      0.9845 0.4956    257          -0.0002  -0.0030   0.0001                 False               False
+                                                             G-trn-3       227      342  10.393   32.7614      0.9920 0.4954    297          -0.0004  -0.0007   0.0002                 False               False
+                                                  exact+u8=add8u_4T8       227      344  10.726   48.1781      0.9965 0.4956    300          -0.0001  -0.0002   0.0002                 False               False
+                               exact+u12g=add12u_0JF+u12m=add12u_0JF       229      378  10.721   22.4364      0.9849 0.4960    301           0.0002  -0.0004   0.0013                 False               False
+                                                             M-rnd-5       229      326  10.220   28.8334      0.9721 0.4953    289          -0.0004  -0.0011   0.0001                 False               False
+                                                  exact+u8=add8u_5NQ       229      331  10.288   39.8598      0.9972 0.4957    300          -0.0001  -0.0002   0.0003                 False               False
+                                                             M-rnd-1       229      341  10.336 1000.0000      1.0000 0.4957    300           0.0000   0.0000   0.0000                 False               False
+                                                  exact+u8=add8u_8FF       230      331  10.123   28.9412      0.9938 0.4952    291          -0.0005  -0.0008   0.0004                 False               False
+                                                             G-trn-2       231      343  10.656   39.7819      0.9980 0.4954    289          -0.0003  -0.0005   0.0002                 False               False
+                                                             M-rnd-4       231      327  10.305   34.6402      0.9950 0.4958    289           0.0001  -0.0003   0.0003                 False               False
+                                                             G-trn-1       231      343  10.316   48.1901      0.9993 0.4957    291          -0.0001  -0.0003   0.0002                 False               False
+                                                             G-rnd-1       233      342  10.317   48.1901      0.9991 0.4957    291          -0.0000  -0.0002   0.0002                 False               False
+                                                             M-rnd-2       234      340  10.764   45.2093      0.9974 0.4956    301          -0.0001  -0.0003   0.0002                 False               False
+                                                             G-rnd-2       234      342  10.511   43.5158      0.9986 0.4957    289          -0.0001  -0.0003   0.0003                 False               False
+                                                  exact+u8=add8u_5R3       234      331  10.214   49.3664      0.9982 0.4956    290          -0.0001  -0.0002   0.0002                 False               False
+                               exact+u12g=add12u_054+u12m=add12u_054       236      356  10.788   13.3552      0.9155 0.4966    337           0.0009  -0.0029   0.0039                 False               False
+                                               exact+s12=add12se_585       237      327   9.862   22.6787      0.9280 0.4960    296           0.0003  -0.0002   0.0014                 False               False
+                                                  exact+u8=add8u_0FP       242      379  11.938 1000.0000      1.0000 0.4957    300           0.0000   0.0000   0.0000                 False               False
+                                               exact+s12=add12se_5CX       245      329   9.864   12.5978      0.9454 0.4963    320           0.0005  -0.0023   0.0031                 False               False
+                                                             G-rnd-6       248      311  10.128   20.6338      0.9780 0.4954    257          -0.0004  -0.0034   0.0003                 False               False
+                                                             M-rnd-3       252      321  10.690   40.3519      1.0000 0.4957    297           0.0000  -0.0002   0.0003                 False               False
+                                                             G-rnd-5       252      314  10.483   26.2000      0.9632 0.4956    289          -0.0001  -0.0009   0.0004                 False               False
+                                                  exact+u8=add8u_2XT       254      325  10.338   23.3866      0.9868 0.4953    302          -0.0004  -0.0011   0.0006                 False               False
+                                                             G-rnd-4       255      317  10.619   31.9075      0.9951 0.4957    289           0.0000  -0.0005   0.0003                 False               False
+                                               exact+s12=add12se_54H       255      368  10.777   31.6968      0.9956 0.4958    290           0.0001  -0.0003   0.0005                 False               False
+                                               exact+s12=add12se_5AL       255      365  10.679   34.0141      0.9969 0.4957    291           0.0000  -0.0003   0.0004                 False               False
+                                               exact+s12=add12se_57E       255      366  10.606   25.3248      0.9913 0.4963    302           0.0006  -0.0000   0.0012                 False               False
+                                               exact+s12=add12se_59U       256      397  11.449   44.5303      0.9965 0.4957    290          -0.0000  -0.0002   0.0002                 False               False
+                                               exact+s12=add12se_5DG       257      360  10.540   26.7718      0.9919 0.4959    305           0.0002  -0.0002   0.0006                 False               False
+                                               exact+s12=add12se_54E       258      354  10.493   22.7654      0.9734 0.4964    291           0.0007  -0.0001   0.0013                 False               False
+                                                             G-rnd-3       259      320  10.872   37.7417      0.9925 0.4958    289           0.0000  -0.0002   0.0004                 False               False
+                                             G-rnd-3+s12=add12se_5CX       259      327   9.950   12.4904      0.9454 0.4961    321           0.0004  -0.0025   0.0031                 False               False
+                                               exact+s12=add12se_59E       259      375  10.879   37.3800      0.9977 0.4957    291           0.0000  -0.0003   0.0003                 False               False
+                                               exact+s12=add12se_54N       261      378  11.188   39.5074      0.9957 0.4957    290           0.0000  -0.0002   0.0004                 False               False
+                                               exact+s12=add12se_58Y       261      425  12.589   48.1079      0.9994 0.4957    291           0.0000  -0.0002   0.0003                 False               False
+                                               exact+s12=add12se_529       262      330   9.963   17.5399      0.9681 0.4970    314           0.0013  -0.0002   0.0023                 False               False
+                                               exact+s12=add12se_570       263      405  11.726   43.6069      0.9966 0.4957    300          -0.0000  -0.0002   0.0003                 False               False
+                                               exact+s12=add12se_5AN       266      426  12.649   39.4225      0.9959 0.4959    300           0.0001  -0.0001   0.0004                 False               False
+                                               exact+s12=add12se_4ZY       266      368  10.821   34.6720      0.9971 0.4955    291          -0.0002  -0.0004   0.0002                 False               False
+                                               exact+s12=add12se_54K       279      436  12.835   50.5580      0.9983 0.4957    300           0.0000  -0.0001   0.0002                 False               False
+                                               exact+s12=add12se_5BQ       282      436  13.271   40.5193      0.9992 0.4958    291           0.0000  -0.0003   0.0003                 False               False
+                               exact+u12g=add12u_13K+u12m=add12u_13K       286      427  12.375   34.0117      0.9935 0.4955    293          -0.0002  -0.0004   0.0003                 False               False
+                               exact+u12g=add12u_0XY+u12m=add12u_0XY       287      428  12.244   22.0788      0.9785 0.4957    291           0.0000  -0.0005   0.0012                 False               False
+                               exact+u12g=add12u_32E+u12m=add12u_32E       288      418  11.812   17.3185      0.9612 0.4964    306           0.0007  -0.0014   0.0018                 False               False
+                               exact+u12g=add12u_20A+u12m=add12u_20A       290      447  13.148   45.1027      0.9994 0.4957    292           0.0000  -0.0002   0.0002                 False               False
+                               exact+u12g=add12u_17B+u12m=add12u_17B       291      411  11.512   24.0453      0.9865 0.4958    285           0.0001  -0.0003   0.0009                 False               False
+                               exact+u12g=add12u_1QE+u12m=add12u_1QE       299      446  12.813   28.0101      0.9937 0.4956    301          -0.0002  -0.0005   0.0005                 False               False
+                               exact+u12g=add12u_0T9+u12m=add12u_0T9       300      423  12.125   29.9930      0.9950 0.4958    301           0.0001  -0.0004   0.0005                 False               False
+                               exact+u12g=add12u_08A+u12m=add12u_08A       307      438  12.794   33.5260      0.9916 0.4957    299          -0.0000  -0.0003   0.0004                 False               False
+                               exact+u12g=add12u_4R6+u12m=add12u_4R6       310      456  13.074   16.7909      0.9543 0.4969    279           0.0012  -0.0001   0.0035                 False               False
+                               exact+u12g=add12u_4YR+u12m=add12u_4YR       311      456  13.327   15.7631      0.9105 0.4974    299           0.0017  -0.0004   0.0044                 False               False
+                               exact+u12g=add12u_4FZ+u12m=add12u_4FZ       313      457  13.217   28.1241      0.9869 0.4955    287          -0.0002  -0.0007   0.0006                 False               False
+                               exact+u12g=add12u_4YK+u12m=add12u_4YK       315      457  13.213   27.2712      0.9899 0.4958    285           0.0001  -0.0005   0.0008                 False               False
+                               exact+u12g=add12u_4XD+u12m=add12u_4XD       316      456  13.453   19.4773      0.9361 0.4951    295          -0.0007  -0.0024   0.0003                 False               False
+                               exact+u12g=add12u_4RF+u12m=add12u_4RF       322      481  13.451   38.9903      0.9926 0.4956    289          -0.0001  -0.0004   0.0002                 False               False
+                               exact+u12g=add12u_2X6+u12m=add12u_2X6       323      448  13.447   39.3253      0.9982 0.4957    301          -0.0001  -0.0003   0.0003                 False               False
+                               exact+u12g=add12u_19A+u12m=add12u_19A       326      518  15.066 1000.0000      1.0000 0.4957    300           0.0000   0.0000   0.0000                 False               False
+
+exact: 224 LUT, 10.316 mW, ODS F 0.4957
+
+Cheapest accepted design by LUT_post:
+  PSNR >= 30 dB                   :  44 accepted; exact+u8=add8u_5ME (216 LUT, 9.783 mW, PSNR 35.9 dB, FOM 0.998, ODS F 0.4957 [-0.0004, +0.0004]); on LUT_post/ODS front: False; on LUT_post/FOM front: True
+  task: non-inferior, delta 0.005 :  88 accepted; exact+u8=add8u_8AS (208 LUT, 9.267 mW, PSNR 12.1 dB, FOM 0.839, ODS F 0.5003 [-0.0029, +0.0115]); on LUT_post/ODS front: True; on LUT_post/FOM front: True
+  task: non-inferior, delta 0.01  :  91 accepted; exact+u8=add8u_8AS (208 LUT, 9.267 mW, PSNR 12.1 dB, FOM 0.839, ODS F 0.5003 [-0.0029, +0.0115]); on LUT_post/ODS front: True; on LUT_post/FOM front: True
+  fidelity: FOM(T0) >= 0.95       :  77 accepted; exact+u8=add8u_8LL (209 LUT, 9.627 mW, PSNR 22.4 dB, FOM 0.984, ODS F 0.4954 [-0.0009, +0.0007]); on LUT_post/ODS front: False; on LUT_post/FOM front: True
+
+Cheapest accepted design by dyn_mW:
+  PSNR >= 30 dB                   :  44 accepted; exact+u8=add8u_5ME (216 LUT, 9.783 mW, PSNR 35.9 dB, FOM 0.998, ODS F 0.4957 [-0.0004, +0.0004]); on dyn_mW/ODS front: False; on dyn_mW/FOM front: True
+  task: non-inferior, delta 0.005 :  88 accepted; exact+u12g=add12u_013+u12m=add12u_013 (210 LUT, 8.574 mW, PSNR 12.6 dB, FOM 0.917, ODS F 0.4989 [-0.0005, +0.0068]); on dyn_mW/ODS front: True; on dyn_mW/FOM front: True
+  task: non-inferior, delta 0.01  :  91 accepted; exact+u12g=add12u_013+u12m=add12u_013 (210 LUT, 8.574 mW, PSNR 12.6 dB, FOM 0.917, ODS F 0.4989 [-0.0005, +0.0068]); on dyn_mW/ODS front: True; on dyn_mW/FOM front: True
+  fidelity: FOM(T0) >= 0.95       :  77 accepted; exact+u12g=add12u_0XE+u12m=add12u_0XE (218 LUT, 9.026 mW, PSNR 21.1 dB, FOM 0.985, ODS F 0.4956 [-0.0010, +0.0010]); on dyn_mW/ODS front: False; on dyn_mW/FOM front: True
+
+Kendall tau-b(psnr, ods_F) over 101 distinct configs: +0.246 (p = 0.00026)
+Kendall tau-b(psnr, fomT0_mean) over 101 distinct configs: +0.820 (p = 7.3e-34)
+Kendall tau-b(fomT0_mean, ods_F) over 101 distinct configs: +0.266 (p = 8e-05)

@@ -1,0 +1,23 @@
+cost view: fabric (hw/*_hls/postroute_fabric.csv)
+  gauss: 85 builds, all csim/cosim/timing OK; DSP range 0-0
+  dct: 30 builds, all csim/cosim/timing OK; DSP range 0-0
+
+=== Gaussian as a smoother (denoising change, dB): 85 designs; exact 535 LUT_post, dpsnr_dn 0; front: 15 designs
+  PSNR >= 30 dB                           :  65 accepted; pick m8u=mul8u_1AGV (495 LUT_post = -7.5% vs exact, 0 DSP, 4 BRAM; dpsnr_dn -1.44); on front: True
+  task: non-inferior, 0.1 dB              :  52 accepted; pick trn8 (509 LUT_post = -4.9% vs exact, 0 DSP, 4 BRAM; dpsnr_dn -0.01773); on front: True
+  task: non-inferior, 0.25 dB             :  57 accepted; pick trn8 (509 LUT_post = -4.9% vs exact, 0 DSP, 4 BRAM; dpsnr_dn -0.01773); on front: True
+  table -> results/pareto_controls/fabric/gaussian_as_a_smoother.csv (rule<i> = acceptance by the i-th rule above)
+
+=== Gaussian as a segmentation front end (- component error): 85 designs; exact 535 LUT_post, neg_comp_err -0; front: 15 designs
+  front-end PSNR >= 30 dB                 :  65 accepted; pick m8u=mul8u_1AGV (495 LUT_post = -7.5% vs exact, 0 DSP, 4 BRAM; neg_comp_err -0.09474); on front: True
+  task: non-inferior, 0.01                :  20 accepted; pick trn3 (519 LUT_post = -3.0% vs exact, 0 DSP, 4 BRAM; neg_comp_err -0.004278); on front: True
+  task: non-inferior, 0.02                :  33 accepted; pick trn4 (517 LUT_post = -3.4% vs exact, 0 DSP, 4 BRAM; neg_comp_err -0.006739); on front: True
+  table -> results/pareto_controls/fabric/gaussian_as_a_segmentation_front_end.csv (rule<i> = acceptance by the i-th rule above)
+
+=== DCT (- BD-rate %): 30 designs; exact 4910 LUT_post, neg_bd_rate -0; front: 3 designs
+  PSNR >= 30 dB                           :  23 accepted; pick csd2 (2859 LUT_post = -41.8% vs exact, 0 DSP, 0 BRAM; neg_bd_rate -1e+09); on front: False
+  task: BD-rate CI upper < 1%             :   9 accepted; pick rnd2 (4641 LUT_post = -5.5% vs exact, 0 DSP, 0 BRAM; neg_bd_rate 0.2417); on front: True
+  task: BD-rate CI upper < 2%             :  12 accepted; pick rnd2 (4641 LUT_post = -5.5% vs exact, 0 DSP, 0 BRAM; neg_bd_rate 0.2417); on front: True
+  table -> results/pareto_controls/fabric/dct.csv (rule<i> = acceptance by the i-th rule above)
+
+pipeline: default view only (Otsu does not close 10 ns with all multipliers in logic)

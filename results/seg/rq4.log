@@ -1,0 +1,62 @@
+50 images; configs with per-image front-end PSNR >= 50 dB: 48-52 per image
+       contrast  edge_dens   near_t         t    n_comp     n_hi  fragility
+count   50.0000    50.0000  50.0000   50.0000   50.0000  50.0000    50.0000
+mean     0.2113     0.0735   0.0157  117.1600   68.3200  50.0400     0.5013
+std      0.0638     0.0545   0.0108   23.2821   55.0426   0.4499     0.1903
+min      0.0663     0.0053   0.0005   71.0000    1.0000  48.0000     0.0000
+25%      0.1632     0.0315   0.0096  100.0000   25.2500  50.0000     0.4400
+50%      0.2127     0.0663   0.0127  112.0000   57.5000  50.0000     0.5100
+75%      0.2438     0.0909   0.0202  124.0000  103.5000  50.0000     0.6550
+max      0.4473     0.2325   0.0433  180.0000  223.0000  52.0000     0.7600
+Spearman(fragility, contrast) = -0.294 (p = 0.038)
+Spearman(fragility, edge_dens) = +0.273 (p = 0.055)
+Spearman(fragility, near_t) = +0.601 (p = 3.9e-06)
+Spearman(fragility, n_comp) = +0.499 (p = 0.00023)
+
+Single-image validation (configs with pooled front-end PSNR >= 50 dB): probability that a random image shows no topology change
+                  psnr_pooled  topo  p_single_image_pass
+config                                                  
+g:u16=add16u_1B4       78.027  0.00                 1.00
+g:trn2                 72.388  0.08                 0.92
+g:rnd2                 72.313  0.16                 0.84
+g:rnd3                 71.225  0.22                 0.78
+g:u16=add16u_1NN       70.759  0.14                 0.86
+g:u16=add16u_1DM       69.049  0.18                 0.82
+g:rnd4                 68.893  0.30                 0.70
+g:trn3                 67.575  0.22                 0.78
+g:m8u=mul8u_125K       66.281  0.34                 0.66
+g:m8u=mul8u_LM7        66.260  0.28                 0.72
+g:u16=add16u_1HK       66.206  0.36                 0.64
+g:rnd5                 66.154  0.24                 0.76
+g:m8u=mul8u_2P7        65.837  0.38                 0.62
+g:u16=add16u_0RN       65.322  0.36                 0.64
+g:u16=add16u_0EM       65.303  0.38                 0.62
+g:u16=add16u_0NK       64.899  0.40                 0.60
+g:trn4                 63.923  0.44                 0.56
+g:u16=add16u_0Q7       63.337  0.50                 0.50
+g:rnd6                 63.161  0.48                 0.52
+g:m8u=mul8u_KEM        63.024  0.44                 0.56
+g:u16=add16u_1JH       62.701  0.54                 0.46
+g:u16=add16u_0FJ       61.872  0.60                 0.40
+g:trn5                 60.646  0.60                 0.40
+g:rnd7                 60.144  0.66                 0.34
+g:m8u=mul8u_GS2        59.993  0.72                 0.28
+g:m8u=mul8u_QJD        58.637  0.76                 0.24
+g:m8u=mul8u_14VP       58.326  0.68                 0.32
+g:trn6                 57.519  0.80                 0.20
+g:rnd8                 57.307  0.72                 0.28
+g:u16=add16u_08F       56.939  0.76                 0.24
+g:m8u=mul8u_150Q       56.255  0.88                 0.12
+g:m8u=mul8u_CK5        55.983  0.88                 0.12
+g:u16=add16u_05T       55.664  0.80                 0.20
+g:m8u=mul8u_2AC        54.991  0.80                 0.20
+g:trn7                 54.484  0.90                 0.10
+g:u16=add16u_0M0       53.174  0.94                 0.06
+g:u16=add16u_09P       53.123  0.82                 0.18
+g:m8u=mul8u_NGR        52.350  0.90                 0.10
+g:m8u=mul8u_2HH        52.224  0.84                 0.16
+g:u16=add16u_1MB       52.024  0.90                 0.10
+g:m8u=mul8u_ZFB        51.775  0.92                 0.08
+g:u16=add16u_0QC       51.679  0.92                 0.08
+g:u16=add16u_073       51.675  0.88                 0.12
+g:trn8                 51.386  0.94                 0.06

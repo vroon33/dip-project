@@ -1,0 +1,33 @@
+96 synthetic images (4 contrasts x 4 textures x 6 seeds); designs with PSNR >= 50 dB per image: 44-53
+
+mean fragility (fraction of >= 50 dB designs that change the topology), rows = contrast, cols = texture
+texture      0      4      8      16
+contrast                            
+20        0.000  0.291  0.657  0.715
+40        0.053  0.000  0.157  0.563
+80        0.000  0.000  0.000  0.150
+160       0.008  0.000  0.000  0.000
+
+mean near_t (%), rows = contrast, cols = texture
+texture      0      4      8      16
+contrast                            
+20        0.338  1.631  8.767  7.561
+40        0.170  0.254  0.594  4.242
+80        0.030  0.046  0.125  0.285
+160       0.003  0.003  0.019  0.059
+
+mean exact component count
+texture    0     4      8      16
+contrast                         
+20        8.7  10.5  146.7  173.0
+40        8.3   7.8    9.0  156.3
+80        8.3   8.3    8.8    9.2
+160       9.2   8.7    9.0    7.2
+Spearman(fragility, near_t) over 96 images = +0.783 (p = 4.4e-21)
+Spearman(fragility, contrast) over 96 images = -0.620 (p = 1.7e-11)
+Spearman(fragility, texture) over 96 images = +0.504 (p = 1.7e-07)
+Spearman(fragility, n_comp) over 96 images = +0.617 (p = 2.1e-11)
+trn2: PSNR 72.3 dB (median); topology changed on 0.05 of images; by texture: a=0: 0.00, a=4: 0.00, a=8: 0.04, a=16: 0.17
+trn4: PSNR 63.8 dB (median); topology changed on 0.15 of images; by texture: a=0: 0.00, a=4: 0.00, a=8: 0.25, a=16: 0.33
+rnd6: PSNR 63.1 dB (median); topology changed on 0.12 of images; by texture: a=0: 0.00, a=4: 0.00, a=8: 0.17, a=16: 0.33
+trn8: PSNR 51.3 dB (median); topology changed on 0.31 of images; by texture: a=0: 0.08, a=4: 0.25, a=8: 0.38, a=16: 0.54

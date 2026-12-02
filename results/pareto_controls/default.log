@@ -1,0 +1,32 @@
+cost view: default (hw/*_hls/postroute.csv)
+  gauss: 85 builds, all csim/cosim/timing OK; DSP range 1-4
+  dct: 30 builds, all csim/cosim/timing OK; DSP range 0-62
+  otsu: 13 builds, all csim/cosim/timing OK; DSP range 14-35
+  open: 1 builds, all csim/cosim/timing OK; DSP range 1-1
+
+=== Gaussian as a smoother (denoising change, dB): 85 designs; exact 322 LUT_post, dpsnr_dn 0; front: 12 designs
+  PSNR >= 30 dB                           :  65 accepted; pick m8u=mul8u_1AGV (276 LUT_post = -14.3% vs exact, 2 DSP, 4 BRAM; dpsnr_dn -1.44); on front: True
+  task: non-inferior, 0.1 dB              :  52 accepted; pick rnd8 (290 LUT_post = -9.9% vs exact, 4 DSP, 4 BRAM; dpsnr_dn -0.001251); on front: True
+  task: non-inferior, 0.25 dB             :  57 accepted; pick rnd8 (290 LUT_post = -9.9% vs exact, 4 DSP, 4 BRAM; dpsnr_dn -0.001251); on front: True
+  table -> results/pareto_controls/default/gaussian_as_a_smoother.csv (rule<i> = acceptance by the i-th rule above)
+
+=== Gaussian as a segmentation front end (- component error): 85 designs; exact 322 LUT_post, neg_comp_err -0; front: 11 designs
+  front-end PSNR >= 30 dB                 :  65 accepted; pick m8u=mul8u_1AGV (276 LUT_post = -14.3% vs exact, 2 DSP, 4 BRAM; neg_comp_err -0.09474); on front: True
+  task: non-inferior, 0.01                :  20 accepted; pick rnd5 (296 LUT_post = -8.1% vs exact, 4 DSP, 4 BRAM; neg_comp_err -0.001438); on front: True
+  task: non-inferior, 0.02                :  33 accepted; pick rnd8 (290 LUT_post = -9.9% vs exact, 4 DSP, 4 BRAM; neg_comp_err -0.01251); on front: True
+  table -> results/pareto_controls/default/gaussian_as_a_segmentation_front_end.csv (rule<i> = acceptance by the i-th rule above)
+
+=== DCT (- BD-rate %): 30 designs; exact 1981 LUT_post, neg_bd_rate -0; front: 3 designs
+  PSNR >= 30 dB                           :  23 accepted; pick rnd5 (1662 LUT_post = -16.1% vs exact, 61 DSP, 0 BRAM; neg_bd_rate -1e+09); on front: False
+  task: BD-rate CI upper < 1%             :   9 accepted; pick rnd2 (1843 LUT_post = -7.0% vs exact, 62 DSP, 0 BRAM; neg_bd_rate 0.2417); on front: True
+  task: BD-rate CI upper < 2%             :  12 accepted; pick rnd2 (1843 LUT_post = -7.0% vs exact, 62 DSP, 0 BRAM; neg_bd_rate 0.2417); on front: True
+  table -> results/pareto_controls/default/dct.csv (rule<i> = acceptance by the i-th rule above)
+
+pipeline cost of the exact design: Gaussian 322 + Otsu 974 + opening 222 LUT
+
+=== Segmentation pipeline (- component error), cost = Gaussian + Otsu + opening: 97 designs; exact 1518 LUT_post, neg_comp_err -0; front: 4 designs
+  front-end PSNR >= 30 dB (Otsu configs: inf):  77 accepted; pick otsu_k16 (935 LUT_post = -38.4% vs exact, 18 DSP, 10 BRAM; neg_comp_err -4.624); on front: True
+  output PSNR >= 30 dB                    :  39 accepted; pick otsu_k6 (1168 LUT_post = -23.1% vs exact, 22 DSP, 10 BRAM; neg_comp_err -0); on front: True
+  task: non-inferior, 0.01                :  24 accepted; pick otsu_k6 (1168 LUT_post = -23.1% vs exact, 22 DSP, 10 BRAM; neg_comp_err -0); on front: True
+  task: non-inferior, 0.02                :  37 accepted; pick otsu_k6 (1168 LUT_post = -23.1% vs exact, 22 DSP, 10 BRAM; neg_comp_err -0); on front: True
+  table -> results/pareto_controls/default/segmentation_pipeline.csv (rule<i> = acceptance by the i-th rule above)
